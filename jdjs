@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Your Name | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #0f0f0f;
+            color: white;
+        }
+
+        header {
+            text-align: center;
+            padding: 80px 20px;
+            background: #111;
+        }
+
+        h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            border-bottom: 1px solid #333;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .card {
+            background: #1a1a1a;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+        }
+
+        .skills span {
+            display: inline-block;
+            background: #222;
+            padding: 8px 15px;
+            margin: 5px;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #111;
+            font-size: 14px;
+            color: #888;
+        }
+
+        a {
+            color: #4da6ff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Your Name</h1>
+    <p>Aspiring Economic Analyst | Finance Student</p>
+    <p>Email: yourmail@gmail.com | GitHub: github.com/yourusername</p>
+</header>
+
+<section>
+    <h2>Introduction</h2>
+    <div class="card">
+        <p>
+            I am a passionate economics student interested in macroeconomic policy,
+            financial stability, and public debt analysis. I enjoy breaking down complex
+            economic issues into structured insights and practical understanding.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Skills</h2>
+    <div class="card skills">
+        <span>Macroeconomic Analysis</span>
+        <span>Monetary Policy Evaluation</span>
+        <span>Excel</span>
+        <span>PowerPoint</span>
+        <span>Data Analysis</span>
+        <span>Critical Thinking</span>
+    </div>
+</section>
+
+<section>
+    <h2>Work Experience</h2>
+    <div class="card">
+        <h3>Intern – ABC Bank</h3>
+        <p><em>June 2024 – August 2024</em></p>
+        <ul>
+            <li>Assisted in financial data analysis.</li>
+            <li>Supported risk assessment reports.</li>
+            <li>Prepared presentation materials for internal meetings.</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>Projects</h2>
+    <div class="card">
+        <h3>Public Debt Crisis in Greece (2010–2023)</h3>
+        <ul>
+            <li>Analyzed ECB monetary policies (SMP, OMT, QE, PEPP).</li>
+            <li>Evaluated impact on bond yields and GDP.</li>
+            <li>Produced a 20-page academic report.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>Financial Market Analysis Project</h3>
+        <ul>
+            <li>Conducted macroeconomic trend analysis.</li>
+            <li>Developed investment risk evaluation framework.</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>Extracurricular Activities</h2>
+    <div class="card">
+        <ul>
+            <li>Member of Economics Club – Organized academic seminars.</li>
+            <li>Volunteer – Financial literacy support program.</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>Certifications</h2>
+    <div class="card">
+        <ul>
+            <li>IELTS 7.0</li>
+            <li>Microsoft Office Specialist (MOS)</li>
+            <li>CFA Level I Candidate</li>
+        </ul>
+    </div>
+</section>
+
+<footer>
+    © 2026 Your Name. All rights reserved.
+</footer>
+
+</body>
+</html>
